@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf1f5;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+.container {
+  max-width: 650px;
+  width: 100%;
+}
+
+.recipe-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.recipe-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.prep-time {
+  background: #fcebf4;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+}
+
+.prep-time h3 {
+  color: #9b2460;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: disc;
+  margin-left: 20px;
+  color: #333;
+}
+
+.ingredients li,
+.instructions li {
+  margin-bottom: 8px;
+}
+
+h2 {
+  color: #9b2460;
+  margin: 20px 0 10px;
+}
+
+.instructions {
+  list-style: decimal;
+  margin-left: 25px;
+  color: #333;
+}
+
+.instructions li b {
+  color: #333;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.nutrition {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition td {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+
+.nutrition td:last-child {
+  text-align: right;
+  font-weight: bold;
+  color: #333;
+}
+/*  for desktop*/
+@media (max-width: 1440px) {
+  body {
+    padding: 20px;
+  }
+
+  .recipe-card {
+    padding: 20px;
+  }
+    h1 {
+        font-size: 1.6rem;
+    }
+    .description {
+        font-size: 0.9rem;
+    }
+    .prep-time {
+        padding: 12px 18px;
+    }
+    h2{
+        font-size: 1.2rem;
+    }
+    .nutrition td{
+        font-size: 0.9rem;
+    }
+}
+/* for phones*/
+@media (max-width: 375px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .prep-time {
+    padding: 10px 15px;
+  }
+}
